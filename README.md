@@ -30,4 +30,4 @@ This project analyzes retail sales data using SQL and Power BI.
 
 ## Author
 
-Keerthika
+Keerthana
